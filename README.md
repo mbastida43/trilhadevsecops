@@ -1,3 +1,1 @@
-"# GSEC" 
-# trilhadevsecops
 # trilhadevsecops

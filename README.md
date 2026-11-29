@@ -1,5 +1,19 @@
 # trilhadevsecops
 
+Trilha de carreira Dev(Sec)Ops em 10 etapas, do Linux ao SRE, com as principais ferramentas de cada nível.
+*A 10-step Dev(Sec)Ops career path, from Linux to SRE, with key tools for each level.*
+
+1. **Linux & CLI**
+2. **Networking & Protocols**
+3. **Version Control** — Git, GitHub
+4. **Scripting & Programming** — Bash, PowerShell, Python
+5. **Containers** — Docker, Buildah
+6. **CI/CD** — GitHub Actions, GitLab CI, Jenkins, Azure Pipelines
+7. **Infrastructure as Code** — Terraform, Ansible
+8. **Cloud Computing** — AWS, Google Cloud, Azure
+9. **Orchestration & GitOps** — Kubernetes, Helm, Argo CD
+10. **Observability, DevSecOps & SRE** — Prometheus, Grafana, SonarQube
+
 📄 [Dev(Sec)Ops Career / Carreira (PDF)](Dev%28Sec%29Ops%20CareerCarreira.pdf)
 
 ## Trilha de Carreira DevOps
